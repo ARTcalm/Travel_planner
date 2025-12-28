@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+:root{
+    --orange: #FF9800;
+    --lightblue: #0097A7;
+    --yellow: #FFD54F;
+    --brown: #8D6E63;
+    --beige: #FFF8E1;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    padding: 0;
+    margin: 0;
+    background: var(--lightblue);
+}
